@@ -1,0 +1,38 @@
+name: kp-wgs
+channels: [conda-forge, bioconda]
+dependencies:
+  - fastqc
+  - trimmomatic
+  - multiqc
+  - shovill
+  - quast
+  - pilon
+  - bwa
+  - samtools
+  - unzip
+  - ncbi-datasets-cli
+  - busco
+  - prodigal
+  - hmmer
+  - prokka
+  - mlst
+  - abricate
+  - ncbi-amrfinderplus
+  - staramr
+  - plasmidfinder
+  - mob_suite
+  - checkm-genome
+  - roary
+  - raxml
+  - parsnp
+  - harvesttools
+  - gubbins
+  - snp-dists
+  - r-base
+  - r-tidyverse
+  - r-ggplot2
+  - r-ggalluvial
+  - r-circlize
+  - bioconductor-complexheatmap
+  - pandas
+# PathogenFinder2: install per its repository documentation.

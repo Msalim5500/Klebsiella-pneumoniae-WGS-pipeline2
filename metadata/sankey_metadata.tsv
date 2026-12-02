@@ -1,0 +1,94 @@
+isolate_id	stage1	stage2	stage3	value
+NOHU9_2KP	NOHU9_2KP	Chromosomal (intrinsic)	BETA-LACTAM	1
+NOHU9_2KP	NOHU9_2KP	Chromosomal (intrinsic)	EFFLUX	2
+NOHU9_2KP	NOHU9_2KP	Chromosomal (intrinsic)	FOSFOMYCIN	1
+NOHU9_2KP	NOHU9_2KP	Chromosomal (intrinsic)	NITROFURAN/PHENICOL/QUINOLONE/TETRACYCLINE	1
+NOHU9_2KP	NOHU9_2KP	Chromosomal (intrinsic)	PHENICOL/QUINOLONE	1
+NOHU9_2KP	NOHU9_2KP	Putative mobile (unconfirmed contig)	AMINOGLYCOSIDE/QUINOLONE	1
+NOHU9_2KP	NOHU9_2KP	Putative mobile (unconfirmed contig)	BETA-LACTAM	2
+NOHU9_2KP	NOHU9_2KP	Putative mobile (unconfirmed contig)	PHENICOL	1
+NOHU9_2KP	NOHU9_2KP	Putative mobile (unconfirmed contig)	QUINOLONE	1
+NOHU9_2KP	NOHU9_2KP	Putative mobile (unconfirmed contig)	TETRACYCLINE	1
+NOHU9_2KP	NOHU9_2KP	Putative mobile (unconfirmed contig)	TRIMETHOPRIM	1
+NOHU38_7KP	NOHU38_7KP	Chromosomal (intrinsic)	BETA-LACTAM	1
+NOHU38_7KP	NOHU38_7KP	Chromosomal (intrinsic)	EFFLUX	2
+NOHU38_7KP	NOHU38_7KP	Chromosomal (intrinsic)	FOSFOMYCIN	1
+NOHU38_7KP	NOHU38_7KP	Chromosomal (intrinsic)	NITROFURAN/PHENICOL/QUINOLONE/TETRACYCLINE	1
+NOHU38_7KP	NOHU38_7KP	Chromosomal (intrinsic)	PHENICOL/QUINOLONE	1
+NOHU38_7KP	NOHU38_7KP	Putative mobile (unconfirmed contig)	AMINOGLYCOSIDE/QUINOLONE	1
+NOHU38_7KP	NOHU38_7KP	Putative mobile (unconfirmed contig)	BETA-LACTAM	2
+NOHU38_7KP	NOHU38_7KP	Putative mobile (unconfirmed contig)	PHENICOL	1
+NOHU38_7KP	NOHU38_7KP	Putative mobile (unconfirmed contig)	QUINOLONE	1
+NOHU38_7KP	NOHU38_7KP	Putative mobile (unconfirmed contig)	TETRACYCLINE	1
+NOHU38_7KP	NOHU38_7KP	Putative mobile (unconfirmed contig)	TRIMETHOPRIM	1
+NOHU53_12KP	NOHU53_12KP	Chromosomal (intrinsic)	BETA-LACTAM	1
+NOHU53_12KP	NOHU53_12KP	Chromosomal (intrinsic)	EFFLUX	2
+NOHU53_12KP	NOHU53_12KP	Chromosomal (intrinsic)	FOSFOMYCIN	1
+NOHU53_12KP	NOHU53_12KP	Chromosomal (intrinsic)	NITROFURAN/PHENICOL/QUINOLONE/TETRACYCLINE	1
+NOHU53_12KP	NOHU53_12KP	Chromosomal (intrinsic)	PHENICOL/QUINOLONE	1
+NOHU53_12KP	NOHU53_12KP	Putative mobile (unconfirmed contig)	AMINOGLYCOSIDE/QUINOLONE	1
+NOHU53_12KP	NOHU53_12KP	Putative mobile (unconfirmed contig)	BETA-LACTAM	2
+NOHU53_12KP	NOHU53_12KP	Putative mobile (unconfirmed contig)	PHENICOL	1
+NOHU53_12KP	NOHU53_12KP	Putative mobile (unconfirmed contig)	QUINOLONE	1
+NOHU53_12KP	NOHU53_12KP	Putative mobile (unconfirmed contig)	TETRACYCLINE	1
+NOHU53_12KP	NOHU53_12KP	Putative mobile (unconfirmed contig)	TRIMETHOPRIM	1
+NOHU58_14KP	NOHU58_14KP	Chromosomal (intrinsic)	BETA-LACTAM	1
+NOHU58_14KP	NOHU58_14KP	Chromosomal (intrinsic)	EFFLUX	2
+NOHU58_14KP	NOHU58_14KP	Chromosomal (intrinsic)	FOSFOMYCIN	1
+NOHU58_14KP	NOHU58_14KP	Chromosomal (intrinsic)	NITROFURAN/PHENICOL/QUINOLONE/TETRACYCLINE	2
+NOHU58_14KP	NOHU58_14KP	Plasmid AC129 (rep_cluster_1195)	BETA-LACTAM	1
+NOHU58_14KP	NOHU58_14KP	Putative mobile (unconfirmed contig)	AMINOGLYCOSIDE	2
+NOHU58_14KP	NOHU58_14KP	Putative mobile (unconfirmed contig)	AMINOGLYCOSIDE/QUINOLONE	1
+NOHU58_14KP	NOHU58_14KP	Putative mobile (unconfirmed contig)	BETA-LACTAM	3
+NOHU58_14KP	NOHU58_14KP	Putative mobile (unconfirmed contig)	MACROLIDE	1
+NOHU58_14KP	NOHU58_14KP	Putative mobile (unconfirmed contig)	MACROLIDE/STREPTOGRAMIN	1
+NOHU58_14KP	NOHU58_14KP	Putative mobile (unconfirmed contig)	PHENICOL	1
+NOHU58_14KP	NOHU58_14KP	Putative mobile (unconfirmed contig)	STREPTOTHRICIN	1
+NOHU58_14KP	NOHU58_14KP	Putative mobile (unconfirmed contig)	SULFONAMIDE	1
+NOHU58_14KP	NOHU58_14KP	Putative mobile (unconfirmed contig)	TETRACYCLINE	1
+NOHU58_14KP	NOHU58_14KP	Putative mobile (unconfirmed contig)	TRIMETHOPRIM	3
+NOHU68_18KP	NOHU68_18KP	Chromosomal (intrinsic)	BETA-LACTAM	1
+NOHU68_18KP	NOHU68_18KP	Chromosomal (intrinsic)	EFFLUX	2
+NOHU68_18KP	NOHU68_18KP	Chromosomal (intrinsic)	FOSFOMYCIN	1
+NOHU68_18KP	NOHU68_18KP	Chromosomal (intrinsic)	NITROFURAN/PHENICOL/QUINOLONE/TETRACYCLINE	1
+NOHU68_18KP	NOHU68_18KP	Chromosomal (intrinsic)	PHENICOL/QUINOLONE	1
+NOHU68_18KP	NOHU68_18KP	Putative mobile (unconfirmed contig)	AMINOGLYCOSIDE	5
+NOHU68_18KP	NOHU68_18KP	Putative mobile (unconfirmed contig)	BETA-LACTAM	5
+NOHU68_18KP	NOHU68_18KP	Putative mobile (unconfirmed contig)	BLEOMYCIN	1
+NOHU68_18KP	NOHU68_18KP	Putative mobile (unconfirmed contig)	MACROLIDE	3
+NOHU68_18KP	NOHU68_18KP	Putative mobile (unconfirmed contig)	MACROLIDE/STREPTOGRAMIN	1
+NOHU68_18KP	NOHU68_18KP	Putative mobile (unconfirmed contig)	PHENICOL	1
+NOHU68_18KP	NOHU68_18KP	Putative mobile (unconfirmed contig)	QUINOLONE	1
+NOHU68_18KP	NOHU68_18KP	Putative mobile (unconfirmed contig)	SULFONAMIDE	2
+NOHU68_18KP	NOHU68_18KP	Putative mobile (unconfirmed contig)	TETRACYCLINE	1
+NOHU68_18KP	NOHU68_18KP	Putative mobile (unconfirmed contig)	TRIMETHOPRIM	1
+NOHU72_20KP	NOHU72_20KP	Chromosomal (intrinsic)	BETA-LACTAM	1
+NOHU72_20KP	NOHU72_20KP	Chromosomal (intrinsic)	EFFLUX	2
+NOHU72_20KP	NOHU72_20KP	Chromosomal (intrinsic)	FOSFOMYCIN	1
+NOHU72_20KP	NOHU72_20KP	Chromosomal (intrinsic)	NITROFURAN/PHENICOL/QUINOLONE/TETRACYCLINE	2
+NOHU72_20KP	NOHU72_20KP	Plasmid AC129 (rep_cluster_1195)	BETA-LACTAM	2
+NOHU72_20KP	NOHU72_20KP	Putative mobile (unconfirmed contig)	AMINOGLYCOSIDE	2
+NOHU72_20KP	NOHU72_20KP	Putative mobile (unconfirmed contig)	AMINOGLYCOSIDE/QUINOLONE	1
+NOHU72_20KP	NOHU72_20KP	Putative mobile (unconfirmed contig)	BETA-LACTAM	2
+NOHU72_20KP	NOHU72_20KP	Putative mobile (unconfirmed contig)	MACROLIDE	1
+NOHU72_20KP	NOHU72_20KP	Putative mobile (unconfirmed contig)	MACROLIDE/STREPTOGRAMIN	1
+NOHU72_20KP	NOHU72_20KP	Putative mobile (unconfirmed contig)	PHENICOL	1
+NOHU72_20KP	NOHU72_20KP	Putative mobile (unconfirmed contig)	STREPTOTHRICIN	1
+NOHU72_20KP	NOHU72_20KP	Putative mobile (unconfirmed contig)	SULFONAMIDE	1
+NOHU72_20KP	NOHU72_20KP	Putative mobile (unconfirmed contig)	TETRACYCLINE	1
+NOHU72_20KP	NOHU72_20KP	Putative mobile (unconfirmed contig)	TRIMETHOPRIM	3
+NOHU82_23KP	NOHU82_23KP	Chromosomal (intrinsic)	BETA-LACTAM	1
+NOHU82_23KP	NOHU82_23KP	Chromosomal (intrinsic)	EFFLUX	2
+NOHU82_23KP	NOHU82_23KP	Chromosomal (intrinsic)	FOSFOMYCIN	1
+NOHU82_23KP	NOHU82_23KP	Chromosomal (intrinsic)	NITROFURAN/PHENICOL/QUINOLONE/TETRACYCLINE	1
+NOHU82_23KP	NOHU82_23KP	Chromosomal (intrinsic)	PHENICOL/QUINOLONE	1
+NOHU82_23KP	NOHU82_23KP	Putative mobile (unconfirmed contig)	AMINOGLYCOSIDE	8
+NOHU82_23KP	NOHU82_23KP	Putative mobile (unconfirmed contig)	BETA-LACTAM	6
+NOHU82_23KP	NOHU82_23KP	Putative mobile (unconfirmed contig)	BLEOMYCIN	1
+NOHU82_23KP	NOHU82_23KP	Putative mobile (unconfirmed contig)	MACROLIDE	3
+NOHU82_23KP	NOHU82_23KP	Putative mobile (unconfirmed contig)	MACROLIDE/STREPTOGRAMIN	1
+NOHU82_23KP	NOHU82_23KP	Putative mobile (unconfirmed contig)	PHENICOL	1
+NOHU82_23KP	NOHU82_23KP	Putative mobile (unconfirmed contig)	QUINOLONE	1
+NOHU82_23KP	NOHU82_23KP	Putative mobile (unconfirmed contig)	SULFONAMIDE	2
+NOHU82_23KP	NOHU82_23KP	Putative mobile (unconfirmed contig)	TETRACYCLINE	1
+NOHU82_23KP	NOHU82_23KP	Putative mobile (unconfirmed contig)	TRIMETHOPRIM	1
