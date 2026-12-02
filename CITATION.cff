@@ -1,8 +1,18 @@
+
 cff-version: 1.2.0
 message: "If you use this pipeline, please cite the associated article."
 title: "Genomic Characterization of Klebsiella pneumoniae Clones ST307, ST383, and ST2096 in a Tertiary Hospital in Türkiye"
 authors:
- Mohammed A. Salim, Songül Budak Diler, Ramazan Köklü, Mohammed H. Abdelraheem, Salih Kumru
+  - family-names: "Salim"
+    given-names: "Mohammed A."
+  - family-names: "Diler"
+    given-names: "Songül Budak"
+  - family-names: "Köklü"
+    given-names: "Ramazan"
+  - family-names: "Abdelraheem"
+    given-names: "Mohammed H."
+  - family-names: "Kumru"
+    given-names: "Salih"
 version: 1.0.0
-repository-code: "https://github.com/<user>/kp-wgs-pipeline"
+repository-code: "https://github.com/Msalim5500/Klebsiella-pneumoniae-WGS-pipeline"
 license: MIT
