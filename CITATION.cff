@@ -1,9 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this pipeline, please cite the associated article."
 title: "Genomic Characterization of Klebsiella pneumoniae Clones ST307, ST383, and ST2096 in a Tertiary Hospital in Türkiye"
-authors:
-  - family-names: "<Surname>"
-    given-names: "<Name>"
 version: 1.0.0
 repository-code: "https://github.com/<user>/kp-wgs-pipeline"
 license: MIT
