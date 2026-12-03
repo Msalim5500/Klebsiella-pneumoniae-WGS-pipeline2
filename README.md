@@ -5,7 +5,7 @@ Code and metadata accompanying the manuscript "Genomic Characterization of Klebs
 ## Metadata
 - `reference_genomes.tsv`: Table 1 (Organism Name, Source, Location, Level, Scaffolds, Size (Mb), Release Date, Accession, References): 14 public genomes + 7 study isolates ("This study").
 - `study_isolates.tsv`: sample_id (reads, Sankey, MLST) mapped to the Table 1 name and accession.
-- `samples.tsv`: read paths. `sankey_metadata.tsv`: 141 AMRFinderPlus hits (Fig. 4 input).
+- `samples.tsv`: read paths. `sankey_metadata.tsv`: 141 AMRFinderPlus hits.
 - `accession_names.tsv`: accession names.
 
 ## Workflow
